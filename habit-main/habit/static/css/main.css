@@ -1,0 +1,257 @@
+/* Global styles */
+body {
+    background: #f7e1f1; /* Light pink background */
+    color: #333333;
+    margin: 0 auto;
+    max-width: 2000px;
+    padding: 0 20px;
+    margin-top: 5rem;
+    padding-left: 200px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #5e2b8d; /* Purple color for headings */
+}
+
+ul {
+    margin: 0;
+}
+
+/* Navbar */
+.bg-steel {
+    background-color: #9b59b6; /* Purple background for navbar */
+}
+
+.site-header .navbar-nav .nav-link {
+    color: #ffffff; /* White color for links */
+}
+
+.site-header .navbar-nav .nav-link:hover {
+    color: #f8b9d4; /* Pink color when hovered */
+}
+
+.site-header .navbar-nav .nav-link.active {
+    font-weight: 500;
+}
+
+/* Content section */
+.content-section {
+    background: #f1c6d1; /* Light pink background */
+    padding: 10px 20px;
+    border: 1px solid #dddddd;
+    border-radius: 3px;
+    margin-bottom: 20px;
+}
+
+/* Form input fields */
+input[type="text"],
+select,
+textarea,
+input[type="number"],
+input[type="email"],
+input[type="password"] {
+    width: 80%;
+    padding: 0.5rem 1rem;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    background-color: #ffffff;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+/* Table styles */
+.table {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #f7e1f1; /* Light pink table background */
+    padding: 10px;
+}
+
+.table td {
+    padding: 8px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.table th {
+    border-radius: 5px;
+    background-color: #9b59b6; /* Purple background for table header */
+    color: #ffffff;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 15px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #ff69b4; /* Pink color for primary buttons */
+    border-color: #ff69b4;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #ff3385; /* Darker pink on hover */
+    border-color: #ff3385;
+}
+
+.btn-danger {
+    background-color: #e74c3c;
+    border-color: #e74c3c;
+    color: #ffffff;
+}
+
+.btn-danger:hover {
+    background-color: #c0392b;
+    border-color: #c0392b;
+}
+
+.btn-success {
+    background-color: #2ecc71;
+    border-color: #2ecc71;
+    color: #ffffff;
+}
+
+.btn-success:hover {
+    background-color: #27ae60;
+    border-color: #27ae60;
+}
+
+.btn-info {
+    background-color: #3498db;
+    border-color: #3498db;
+    color: #ffffff;
+}
+
+.btn-info:hover {
+    background-color: #2980b9;
+    border-color: #2980b9;
+}
+
+.btn-warning {
+    background-color: #f39c12;
+    border-color: #f39c12;
+    color: #212529;
+}
+
+.btn-warning:hover {
+    background-color: #d35400;
+    border-color: #d35400;
+}
+
+/* Switcher button */
+.switcher-button {
+    border-radius: 15px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.switcher-button.active {
+    background-color: #ff69b4; /* Pink color for active state */
+    border-color: #ff69b4;
+    color: #ffffff;
+}
+
+.switcher-button:not(.active) {
+    background-color: #f1c6d1; /* Light pink color for inactive state */
+    border-color: #bdc3c7;
+    color: #5e2b8d; /* Purple text for inactive state */
+}
+
+.switcher-button:hover:not(.active) {
+    background-color: #f8b9d4; /* Light pink on hover for inactive */
+    border-color: #f1a8b2;
+}
+
+/* Streak Card */
+.streak-card {
+    background-color: #f7e1f1; /* Light pink background */
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Custom Margin */
+.custom-margin {
+    margin-right: 20px;
+}
+
+/* Streak Value */
+.streak-value {
+    font-size: 36px;
+    color: #9b59b6; /* Purple color for streak value */
+    margin-top: 10px;
+}
+
+/* Progress Bar */
+.progress {
+    height: 20px;
+    border-radius: 8px;
+    background-color: #e6c5e1; /* Light pink progress bar */
+}
+
+.progress-bar {
+    border-radius: 8px;
+    color: #9b59b6; /* Purple progress */
+}
+
+/* Profile/Completed Card */
+.completed-card {
+    background-color: #f7e1f1; /* Light pink background */
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.completed-info-line {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+/* Custom Input Styles */
+.input-group .start-date-field {
+    width: 80%;
+    padding: 0.5rem 1rem;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    background-color: #ffffff;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.form-select {
+    width: 80%;
+    padding: 0.5rem 1rem;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    background-color: #ffffff;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+    text-transform: capitalize;
+}
+
+.form-select option {
+    padding: 0.5rem 1rem;
+    font-size: 16px;
+}
+
+/* Error Message Styles */
+.text-danger {
+    color: #e74c3c; /* Red color for error messages */
+}
